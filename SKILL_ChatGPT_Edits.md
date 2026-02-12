@@ -31,8 +31,29 @@ priority: mandatory
 
 ## 1.1 Global Installation
 
-* uv MUST be installed globally on developer and CI systems.
-* Python runtimes SHOULD be installed and pinned via uv.
+uv MUST be installed globally on developer and CI systems.
+
+**macOS / Linux:**
+```bash
+curl -LsSf https://astral.sh/uv/install.sh | sh
+```
+
+**Windows:**
+```bash
+powershell -ExecutionPolicy ByPass -c "irm https://astral.sh/uv/install.ps1 | iex"
+```
+
+**Homebrew (macOS / Linux):**
+```bash
+brew install uv
+```
+
+**Verify installation:**
+```bash
+uv --version
+```
+
+Python runtimes SHOULD be installed and pinned via uv.
 
 ## 1.2 Python Versioning
 

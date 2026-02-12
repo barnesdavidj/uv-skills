@@ -13,6 +13,30 @@ priority: mandatory
 
 This SKILL enforces **uv** as the mandatory standard for all Python projects. Agents MUST use uv for initialization, dependency management, and execution. Non-uv Python projects are refused unless explicitly overridden by the user.
 
+## Installation
+
+Install uv globally using one of these methods:
+
+**macOS / Linux:**
+```bash
+curl -LsSf https://astral.sh/uv/install.sh | sh
+```
+
+**Windows:**
+```bash
+powershell -ExecutionPolicy ByPass -c "irm https://astral.sh/uv/install.ps1 | iex"
+```
+
+**Homebrew (macOS / Linux):**
+```bash
+brew install uv
+```
+
+**Verify installation:**
+```bash
+uv --version
+```
+
 ## Core Rules
 
 ### ✅ MUST DO
